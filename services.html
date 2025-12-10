@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government of India - Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to Main Content Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <!-- Header (Same as Home) -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="accessibility-controls">
+                    <button id="font-decrease" aria-label="Decrease Font Size"><i class="fas fa-font" style="font-size: 0.8em;"></i></button>
+                    <button id="font-normal" aria-label="Normal Font Size"><i class="fas fa-font"></i></button>
+                    <button id="font-increase" aria-label="Increase Font Size"><i class="fas fa-font" style="font-size: 1.2em;"></i></button>
+                    <button id="dark-mode-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    <button id="high-contrast-toggle" aria-label="Toggle High Contrast"><i class="fas fa-adjust"></i></button>
+                </div>
+                <div class="language-toggle">
+                    <button id="lang-en" class="active" aria-label="Switch to English">EN</button>
+                    <button id="lang-hi" aria-label="Switch to Hindi">HI</button>
+                </div>
+            </div>
+        </div>
+        <div class="main-header">
+            <div class="container">
+                <div class="logo-container">
+                    <div class="emblem" aria-hidden="true">
+                        <img src="https://i.imgur.com/kCx2j2c.png" alt="National Emblem of India">
+                    </div>
+                    <div class="govt-name">
+                        <h1>Government of India</h1>
+                        <p class="tagline">सत्यमेव जयते</p>
+                    </div>
+                </div>
+                <div class="search-container">
+                    <input type="search" id="search-input" placeholder="Search..." aria-label="Search Website">
+                    <button id="search-button" aria-label="Search"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html" class="active" aria-current="page">Services</a></li>
+                    <li><a href="schemes.html">Schemes</a></li>
+                    <li><a href="citizen-support.html">Citizen Support</a></li>
+                    <li><a href="grievance.html">Grievance</a></li>
+                    <li><a href="accessibility.html">Accessibility</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" class="container">
+        <section class="page-header" aria-labelledby="page-heading">
+            <h1 id="page-heading">Government Services</h1>
+            <p>Access various government services online</p>
+        </section>
+        
+        <section class="service-categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading">Service Categories</h2>
+            <div class="category-tabs">
+                <button class="tab-button active" data-category="all" aria-pressed="true">All Services</button>
+                <button class="tab-button" data-category="citizen" aria-pressed="false">For Citizens</button>
+                <button class="tab-button" data-category="business" aria-pressed="false">For Businesses</button>
+            </div>
+        </section>
+        
+        <section class="services-list" aria-labelledby="services-heading">
+            <h2 id="services-heading" class="visually-hidden">Available Services</h2>
+            
+            <div class="service-category" data-category="citizen">
+                <h3>Passport Services</h3>
+                <div class="service-cards">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                        <h4>Apply for New Passport</h4>
+                        <p>Apply for a fresh passport online</p>
+                        <a href="#" aria-label="Apply for a new passport">Apply Now</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-sync-alt"></i></div>
+                        <h4>Passport Renewal</h4>
+                        <p>Renew your expired passport</p>
+                        <a href="#" aria-label="Renew your passport">Renew Now</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Track Application</h4>
+                        <p>Check the status of your passport application</p>
+                        <a href="#" aria-label="Track your passport application">Track Status</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="service-category" data-category="citizen">
+                <h3>Income Tax Services</h3>
+                <div class="service-cards">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-invoice"></i></div>
+                        <h4>File Income Tax Return</h4>
+                        <p>File your income tax return online</p>
+                        <a href="#" aria-label="File your income tax return">File Now</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-calculator"></i></div>
+                        <h4>Tax Calculator</h4>
+                        <p>Calculate your tax liability</p>
+                        <a href="#" aria-label="Calculate your tax">Calculate Tax</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-category" data-category="business">
+                <h3>Business Services</h3>
+                <div class="service-cards">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                        <h4>Company Registration</h4>
+                        <p>Register a new business or company</p>
+                        <a href="#" aria-label="Register a new company">Register Now</a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-file-contract"></i></div>
+                        <h4>GST Registration</h4>
+                        <p>Register for Goods and Services Tax</p>
+                        <a href="#" aria-label="Register for GST">Register Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer (Same as Home) -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="schemes.html">Schemes</a></li>
+                        <li><a href="citizen-support.html">Citizen Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Forms</a></li>
+                        <li><a href="#">Documents</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">RTI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p>Government of India</p>
+                        <p>New Delhi, 110001</p>
+                        <p>Phone: <a href="tel:1800111800">1800-111-800</a></p>
+                        <p>Email: <a href="mailto:contact@gov.in">contact@gov.in</a></p>
+                    </address>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Visit our Facebook page"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Visit our Twitter page"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Visit our Instagram page"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Visit our YouTube channel"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Government of India. All Rights Reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="accessibility.html">Accessibility Statement</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

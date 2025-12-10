@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government of India - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to Main Content Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="accessibility-controls">
+                    <button id="font-decrease" aria-label="Decrease Font Size"><i class="fas fa-font" style="font-size: 0.8em;"></i></button>
+                    <button id="font-normal" aria-label="Normal Font Size"><i class="fas fa-font"></i></button>
+                    <button id="font-increase" aria-label="Increase Font Size"><i class="fas fa-font" style="font-size: 1.2em;"></i></button>
+                    <button id="dark-mode-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    <button id="high-contrast-toggle" aria-label="Toggle High Contrast"><i class="fas fa-adjust"></i></button>
+                </div>
+                <div class="language-toggle">
+                    <button id="lang-en" class="active" aria-label="Switch to English">EN</button>
+                    <button id="lang-hi" aria-label="Switch to Hindi">HI</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo-container">
+                    <div class="emblem" aria-hidden="true">
+                        <img src="https://i.imgur.com/kCx2j2c.png" alt="National Emblem of India">
+                    </div>
+                    <div class="govt-name">
+                        <h1>Government of India</h1>
+                        <p class="tagline">सत्यमेव जयते</p>
+                    </div>
+                </div>
+                
+                <div class="search-container">
+                    <input type="search" id="search-input" placeholder="Search..." aria-label="Search Website">
+                    <button id="search-button" aria-label="Search"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="schemes.html">Schemes</a></li>
+                    <li><a href="citizen-support.html">Citizen Support</a></li>
+                    <li><a href="grievance.html">Grievance</a></li>
+                    <li><a href="accessibility.html">Accessibility</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" class="container">
+        <!-- Hero Section -->
+        <section class="hero-section" aria-labelledby="hero-heading">
+            <h1 id="hero-heading">Welcome to the Government of India Portal</h1>
+            <p>Your gateway to government information and services</p>
+        </section>
+        
+        <!-- Quick Links -->
+        <section class="quick-links" aria-labelledby="quick-links-heading">
+            <h2 id="quick-links-heading">Quick Links</h2>
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3><a href="services.html">Passport Services</a></h3>
+                    <p>Apply for new passport, renewal, and related services</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3><a href="services.html">Income Tax</a></h3>
+                    <p>File returns, check refund status, and tax information</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3><a href="services.html">Health Services</a></h3>
+                    <p>Health insurance, hospitals, and medical facilities</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3><a href="services.html">Education</a></h3>
+                    <p>Scholarships, educational loans, and institutions</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Latest Updates -->
+        <section class="updates-section" aria-labelledby="updates-heading">
+            <h2 id="updates-heading">Latest Updates</h2>
+            <div class="updates-container">
+                <div class="update-item">
+                    <div class="update-date">15 June 2023</div>
+                    <h3>New Digital Service Portal Launched</h3>
+                    <p>Citizens can now access all government services through a unified digital platform.</p>
+                    <a href="#" aria-label="Read more about New Digital Service Portal">Read More</a>
+                </div>
+                
+                <div class="update-item">
+                    <div class="update-date">10 June 2023</div>
+                    <h3>Revised Guidelines for Ayushman Bharat</h3>
+                    <p>Updated eligibility criteria and expanded coverage for healthcare benefits.</p>
+                    <a href="#" aria-label="Read more about Revised Guidelines for Ayushman Bharat">Read More</a>
+                </div>
+                
+                <div class="update-item">
+                    <div class="update-date">5 June 2023</div>
+                    <h3>PM Kisan Samman Nidhi Extended</h3>
+                    <p>Additional benefits announced for farmers under the PM Kisan scheme.</p>
+                    <a href="#" aria-label="Read more about PM Kisan Samman Nidhi Extension">Read More</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Schemes Spotlight -->
+        <section class="schemes-spotlight" aria-labelledby="schemes-heading">
+            <h2 id="schemes-heading">Featured Government Schemes</h2>
+            <div class="schemes-container">
+                <div class="scheme-item">
+                    <img src="https://i.imgur.com/gN1j6tS.jpeg" alt="Pradhan Mantri Awas Yojana">
+                    <h3>Pradhan Mantri Awas Yojana</h3>
+                    <p>Housing for All by 2022</p>
+                    <a href="schemes.html" aria-label="Learn more about Pradhan Mantri Awas Yojana">Learn More</a>
+                </div>
+                
+                <div class="scheme-item">
+                    <img src="https://i.imgur.com/QhJ6r4k.jpeg" alt="Skill India">
+                    <h3>Skill India Mission</h3>
+                    <p>Empowering youth with skills for employment</p>
+                    <a href="schemes.html" aria-label="Learn more about Skill India Mission">Learn More</a>
+                </div>
+                
+                <div class="scheme-item">
+                    <img src="https://i.imgur.com/uG2p0jM.jpeg" alt="Digital India">
+                    <h3>Digital India</h3>
+                    <p>Transforming India into a digitally empowered society</p>
+                    <a href="schemes.html" aria-label="Learn more about Digital India">Learn More</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="schemes.html">Schemes</a></li>
+                        <li><a href="citizen-support.html">Citizen Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Forms</a></li>
+                        <li><a href="#">Documents</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">RTI</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p>Government of India</p>
+                        <p>New Delhi, 110001</p>
+                        <p>Phone: <a href="tel:1800111800">1800-111-800</a></p>
+                        <p>Email: <a href="mailto:contact@gov.in">contact@gov.in</a></p>
+                    </address>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Visit our Facebook page"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Visit our Twitter page"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Visit our Instagram page"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Visit our YouTube channel"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Government of India. All Rights Reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="accessibility.html">Accessibility Statement</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

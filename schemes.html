@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Government of India - Schemes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip to Main Content Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <div class="top-bar">
+            <div class="container">
+                <div class="accessibility-controls">
+                    <button id="font-decrease" aria-label="Decrease Font Size"><i class="fas fa-font" style="font-size: 0.8em;"></i></button>
+                    <button id="font-normal" aria-label="Normal Font Size"><i class="fas fa-font"></i></button>
+                    <button id="font-increase" aria-label="Increase Font Size"><i class="fas fa-font" style="font-size: 1.2em;"></i></button>
+                    <button id="dark-mode-toggle" aria-label="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+                    <button id="high-contrast-toggle" aria-label="Toggle High Contrast"><i class="fas fa-adjust"></i></button>
+                </div>
+                <div class="language-toggle">
+                    <button id="lang-en" class="active" aria-label="Switch to English">EN</button>
+                    <button id="lang-hi" aria-label="Switch to Hindi">HI</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="main-header">
+            <div class="container">
+                <div class="logo-container">
+                    <div class="emblem" aria-hidden="true">
+                        <img src="https://picsum.photos/seed/ashokachakra/80/80.jpg" alt="National Emblem of India">
+                    </div>
+                    <div class="govt-name">
+                        <h1>Government of India</h1>
+                        <p class="tagline">सत्यमेव जयते</p>
+                    </div>
+                </div>
+                
+                <div class="search-container">
+                    <input type="search" id="search-input" placeholder="Search..." aria-label="Search Website">
+                    <button id="search-button" aria-label="Search"><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="main-nav" role="navigation" aria-label="Main Navigation">
+            <div class="container">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="schemes.html" class="active" aria-current="page">Schemes</a></li>
+                    <li><a href="citizen-support.html">Citizen Support</a></li>
+                    <li><a href="grievance.html">Grievance</a></li>
+                    <li><a href="accessibility.html">Accessibility</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <!-- Main Content -->
+    <main id="main-content" class="container">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-heading">
+            <h1 id="page-heading">Government Schemes</h1>
+            <p>Information about various government schemes and initiatives</p>
+        </section>
+        
+        <!-- Scheme Search -->
+        <section class="scheme-search" aria-labelledby="search-heading">
+            <h2 id="search-heading" class="visually-hidden">Search Schemes</h2>
+            <div class="search-box">
+                <input type="search" id="scheme-search" placeholder="Search for schemes..." aria-label="Search for schemes">
+                <button id="scheme-search-btn" aria-label="Search schemes"><i class="fas fa-search"></i></button>
+            </div>
+        </section>
+        
+        <!-- Scheme Categories -->
+        <section class="scheme-categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading">Scheme Categories</h2>
+            <div class="category-tabs">
+                <button class="tab-button active" data-category="all" aria-pressed="true">All Schemes</button>
+                <button class="tab-button" data-category="agriculture" aria-pressed="false">Agriculture</button>
+                <button class="tab-button" data-category="education" aria-pressed="false">Education</button>
+                <button class="tab-button" data-category="health" aria-pressed="false">Health</button>
+                <button class="tab-button" data-category="finance" aria-pressed="false">Finance</button>
+                <button class="tab-button" data-category="women" aria-pressed="false">Women & Child</button>
+            </div>
+        </section>
+        
+        <!-- Schemes List -->
+        <section class="schemes-list" aria-labelledby="schemes-heading">
+            <h2 id="schemes-heading" class="visually-hidden">Available Schemes</h2>
+            
+            <div class="scheme-item" data-category="finance" id="pmawas">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/pmawas/300/200.jpg" alt="Pradhan Mantri Awas Yojana">
+                </div>
+                <div class="scheme-content">
+                    <h3>Pradhan Mantri Awas Yojana (PMAY)</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Housing</span>
+                        <span class="scheme-launch">Launched: 2015</span>
+                    </div>
+                    <p>Housing for All by 2022 mission aims to provide affordable housing to urban poor.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Interest subsidy on home loans</li>
+                            <li>Credit Linked Subsidy Scheme (CLSS)</li>
+                            <li>Affordable housing in partnership</li>
+                            <li>Beneficiary-led individual house construction</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for Pradhan Mantri Awas Yojana">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about Pradhan Mantri Awas Yojana">Know More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheme-item" data-category="education" id="skillindia">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/skillindia/300/200.jpg" alt="Skill India Mission">
+                </div>
+                <div class="scheme-content">
+                    <h3>Skill India Mission</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Skill Development</span>
+                        <span class="scheme-launch">Launched: 2015</span>
+                    </div>
+                    <p>Skill India Mission aims to train over 400 million people in India in different skills by 2022.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>National Skill Development Mission</li>
+                            <li>Pradhan Mantri Kaushal Vikas Yojana (PMKVY)</li>
+                            <li>Skill Loan scheme</li>
+                            <li>Recognition of Prior Learning</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for Skill India Mission">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about Skill India Mission">Know More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheme-item" data-category="finance" id="digitalindia">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/digitalindia/300/200.jpg" alt="Digital India">
+                </div>
+                <div class="scheme-content">
+                    <h3>Digital India</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Digital Transformation</span>
+                        <span class="scheme-launch">Launched: 2015</span>
+                    </div>
+                    <p>Digital India aims to transform India into a digitally empowered society and knowledge economy.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Digital Infrastructure as a Utility</li>
+                            <li>Governance & Services on Demand</li>
+                            <li>Digital Empowerment of Citizens</li>
+                            <li>BharatNet for rural connectivity</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for Digital India services">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about Digital India">Know More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheme-item" data-category="agriculture" id="pmkisan">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/pmkisan/300/200.jpg" alt="PM Kisan Samman Nidhi">
+                </div>
+                <div class="scheme-content">
+                    <h3>Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Agriculture</span>
+                        <span class="scheme-launch">Launched: 2019</span>
+                    </div>
+                    <p>PM-KISAN scheme aims to provide income support to all landholding farmer families.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>₹6,000 per year in three equal installments</li>
+                            <li>Direct transfer to bank accounts</li>
+                            <li>Coverage of 14 crore beneficiaries</li>
+                            <li>Self-registration through CSC centers</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for PM Kisan Samman Nidhi">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about PM Kisan Samman Nidhi">Know More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheme-item" data-category="women" id="betibachao">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/betibachao/300/200.jpg" alt="Beti Bachao Beti Padhao">
+                </div>
+                <div class="scheme-content">
+                    <h3>Beti Bachao, Beti Padhao</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Women & Child Development</span>
+                        <span class="scheme-launch">Launched: 2015</span>
+                    </div>
+                    <p>Beti Bachao, Beti Padhao scheme aims to address the declining child sex ratio and empower girls.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Prevention of gender biased sex selective elimination</li>
+                            <li>Ensuring survival and protection of the girl child</li>
+                            <li>Ensuring education and participation of the girl child</li>
+                            <li>Multi-sectoral action in 100 selected districts</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for Beti Bachao Beti Padhao">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about Beti Bachao Beti Padhao">Know More</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scheme-item" data-category="health" id="ayushman">
+                <div class="scheme-image">
+                    <img src="https://picsum.photos/seed/ayushman/300/200.jpg" alt="Ayushman Bharat">
+                </div>
+                <div class="scheme-content">
+                    <h3>Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)</h3>
+                    <div class="scheme-meta">
+                        <span class="scheme-category">Health</span>
+                        <span class="scheme-launch">Launched: 2018</span>
+                    </div>
+                    <p>AB-PMJAY aims to provide health coverage to poor and vulnerable families.</p>
+                    <div class="scheme-highlights">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Health coverage of ₹5 lakh per family per year</li>
+                            <li>Cashless and paperless access to services</li>
+                            <li>Coverage for secondary and tertiary care</li>
+                            <li>Empaneled hospitals across the country</li>
+                        </ul>
+                    </div>
+                    <div class="scheme-actions">
+                        <a href="#" class="btn-primary" aria-label="Apply for Ayushman Bharat">Apply Now</a>
+                        <a href="#" class="btn-secondary" aria-label="Learn more about Ayushman Bharat">Know More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="schemes.html">Schemes</a></li>
+                        <li><a href="citizen-support.html">Citizen Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Forms</a></li>
+                        <li><a href="#">Documents</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">RTI</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p>Government of India</p>
+                        <p>New Delhi, 110001</p>
+                        <p>Phone: <a href="tel:1800111800">1800-111-800</a></p>
+                        <p>Email: <a href="mailto:contact@gov.in">contact@gov.in</a></p>
+                    </address>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="Visit our Facebook page"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Visit our Twitter page"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Visit our Instagram page"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Visit our YouTube channel"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; 2023 Government of India. All Rights Reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="accessibility.html">Accessibility Statement</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
